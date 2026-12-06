@@ -80,11 +80,6 @@ figcaption { color: var(--muted); font-size: 11px; line-height: 1.7; text-align:
 .collapse-pair h3 { margin: 3px 0 9px; font-size: 16px; font-weight: 600; letter-spacing: -.3px; }
 .collapse-pair p { color: var(--muted); font-size: 13px; line-height: 1.8; }
 .collapse-pair strong { color: #465268; font-weight: 500; }
-.takeaway { display: flex; align-items: center; gap: 14px; margin-top: 28px; padding: 16px 22px; color: var(--accent-dark); background: var(--accent-light); border-radius: 5px; }
-.takeaway p { font-size: 16px; letter-spacing: -.15px; }
-.takeaway-symbol { font-size: 24px; line-height: 1; color: #8099e4; }
-.takeaway a { margin-left: auto; display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 1px solid #bcccf8; border-radius: 50%; }
-.takeaway a:hover { background: #dce5ff; }
 .section { padding: 0; }
 .method-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 54px; }
 .method-item { border-top: 1px solid var(--line); padding-top: 20px; }
@@ -215,8 +210,6 @@ body.dialog-open { overflow: hidden; }
   .collapse-pair article { gap: 10px; }
   .collapse-pair h3 { font-size: 14px; }
   .collapse-pair p { font-size: 12px; }
-  .takeaway { padding: 14px 16px; }
-  .takeaway p { font-size: 14px; }
 
   .method-pair { gap: 24px; }
   .method-item h3 { font-size: 22px; }
@@ -270,10 +263,6 @@ body.dialog-open { overflow: hidden; }
   .collapse-pair { grid-template-columns: 1fr; gap: 21px; }
   .collapse-pair article { gap: 13px; }
   .collapse-pair h3 { margin-bottom: 6px; }
-  .takeaway { gap: 9px; padding: 13px; }
-  .takeaway p { font-size: 12px; }
-  .takeaway-symbol { font-size: 21px; }
-  .takeaway a { width: 23px; height: 23px; }
   .method-pair { grid-template-columns: 1fr; gap: 25px; }
   .method-label { margin-bottom: 14px; }
   .method-item h3 { font-size: 23px; }
